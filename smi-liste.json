@@ -12,7 +12,7 @@
    "an": {
     "target": 124.8,
     "date": "18.11.2026",
-    "range": "95.00–150.00",
+    "range": "95.00–145.00",
     "rating": "6 Kauf / 13 Halten / 2 Verkauf (21 Analysten)",
     "src": "cash.ch"
    }
@@ -27,9 +27,9 @@
    "macro": "Russland-Exit, Franken-Stärke",
    "an": {
     "target": 89.35,
-    "date": "17.11.2026",
+    "date": "27.11.2026",
     "range": "76.00–100.00",
-    "rating": "8 Kauf / 11 Halten / 1 Verkauf (20 Analysten)",
+    "rating": "11 Kauf / 8 Halten / 1 Verkauf (20 Analysten)",
     "src": "cash.ch"
    }
   },
@@ -41,10 +41,10 @@
    "risk": "mid",
    "macro": "Pharma-Zoll, Franken-Stärke",
    "an": {
-    "target": 75.78,
-    "date": "06.11.2026",
-    "range": "50.00–95.00",
-    "rating": "14 Kauf / 1 Neutral / 1 Verkauf (16 Analysten)",
+    "target": 75.89,
+    "date": "17.11.2026",
+    "range": "52.00–95.00",
+    "rating": "14 Kauf / 1 Halten / 1 Verkauf (16 Analysten)",
     "src": "cash.ch"
    }
   },
@@ -56,10 +56,10 @@
    "risk": "mid",
    "macro": "Pharma-Zoll indirekt (Kunden)",
    "an": {
-    "target": 712.82,
-    "date": "20.11.2026",
-    "range": "590.00–887.00",
-    "rating": "18 Kauf / 1 Halten / 0 Verkauf (19 Analysten)",
+    "target": 729.82,
+    "date": "24.11.2026",
+    "range": "590.00–900.00",
+    "rating": "18 Kauf / 1 Halten (19 Analysten)",
     "src": "cash.ch"
    }
   },
@@ -71,11 +71,11 @@
    "risk": "low",
    "macro": "Franken-Stärke, China-Konkurrenz",
    "an": {
-    "target": 3639.67,
-    "date": "23.10.2026",
-    "range": "2900.00–4500.00",
-    "rating": "7 Kauf / 9 Neutral / 2 Verkauf (18 Analysten)",
-    "src": "cash.ch"
+    "target": 3519,
+    "date": "02.12.2026",
+    "range": "2914.86–4211.13",
+    "rating": "14 Kauf / 11 Halten / 3 Verkauf (28 Analysten)",
+    "src": "aktien.guide"
    }
   },
   {
@@ -86,11 +86,11 @@
    "risk": "mid",
    "macro": "US-Zoll 12,5%, China-Konkurrenz",
    "an": {
-    "target": 82.6,
-    "date": "19.11.2026",
-    "range": "57.00–95.00",
-    "rating": "14 Kauf / 23 Halten / 2 Verkauf (39 Analysten)",
-    "src": "cash.ch"
+    "target": 82.31,
+    "date": "02.12.2026",
+    "range": "64.16–97.83",
+    "rating": "5 Kauf / 20 Halten / 1 Verkauf (28 Analysten)",
+    "src": "investing.com"
    }
   },
   {
@@ -102,7 +102,7 @@
    "macro": "Fed-Zinsentscheid, globale Bankrisiken",
    "an": {
     "target": 45.45,
-    "date": "18.11.2026",
+    "date": "27.11.2026",
     "range": "38.00–60.00",
     "rating": "7 Kauf / 8 Halten / 2 Verkauf (17 Analysten)",
     "src": "cash.ch"
@@ -116,10 +116,10 @@
    "risk": "mid",
    "macro": "Zinsniveau, geopolitische Grossschäden",
    "an": {
-    "target": 618.01,
-    "date": "13.11.2026",
-    "range": "525.00–902.00",
-    "rating": "5 Kauf / 9 Neutral / 5 Verkauf (20 Analysten)",
+    "target": 639.66,
+    "date": "02.12.2026",
+    "range": "525.00–961.00",
+    "rating": "5 Kauf / 12 Halten / 3 Verkauf (20 Analysten)",
     "src": "cash.ch"
    }
   },
@@ -131,11 +131,11 @@
    "risk": "mid",
    "macro": "Zinsniveau, Klima-/Kriegsrisiken",
    "an": {
-    "target": 136,
-    "date": "09.11.2026",
-    "range": "110.00–179.00",
-    "rating": "3 Kauf / 7 Halten / 10 Verkauf (20 Analysten)",
-    "src": "cash.ch"
+    "target": 130.51,
+    "date": "27.11.2026",
+    "range": "112.12–148.63",
+    "rating": "0 Kauf / 3 Halten / 13 Verkaufen (16 Analysten)",
+    "src": "stockanalysis.com"
    }
   },
   {
@@ -146,11 +146,11 @@
    "risk": "mid",
    "macro": "Zinsniveau",
    "an": {
-    "target": 891,
-    "date": "17.11.2026",
-    "range": "775.00–1125.00",
-    "rating": "1 Kauf / 8 Halten / 6 Verkauf (15 Analysten, Bloomberg-Daten)",
-    "src": "cash.ch"
+    "target": 897.22,
+    "date": "27.11.2026",
+    "range": "750.00–1125.00",
+    "rating": "1 Strong Buy / 0 Kauf / 6 Halten / 3 Verkauf / 1 Strong Sell (11 Analysten)",
+    "src": "stockanalysis.com"
    }
   },
   {
@@ -161,9 +161,9 @@
    "risk": "high",
    "macro": "Franken-Stärke, US-Zoll, China-Nachfrage",
    "an": {
-    "target": 213.11,
-    "date": "20.11.2026",
-    "range": "163.00–240.00",
+    "target": 210.89,
+    "date": "13.11.2026",
+    "range": "170.00–240.00",
     "rating": "16 Kauf / 3 Halten / 1 Verkauf (20 Analysten)",
     "src": "cash.ch"
    }
@@ -176,11 +176,11 @@
    "risk": "high",
    "macro": "Franken-Stärke, China-Konkurrenz",
    "an": {
-    "target": 207,
-    "date": "12.11.2026",
-    "range": "159.00–245.00",
-    "rating": "11 Kauf / 6 Halten / 1 Verkauf (18 Analysten)",
-    "src": "investing.com"
+    "target": 209.47,
+    "date": "02.12.2026",
+    "range": "175.00–245.00",
+    "rating": "12 Kauf / 7 Neutral / 0 Verkauf (19 Analysten)",
+    "src": "cash.ch"
    }
   },
   {
@@ -192,7 +192,7 @@
    "macro": "Globale Risikoaversion, Zinsniveau",
    "an": {
     "target": 743.94,
-    "date": "20.11.2026",
+    "date": "19.11.2026",
     "range": "550.00–980.00",
     "rating": "7 Kauf / 9 Halten / 3 Verkauf (19 Analysten)",
     "src": "cash.ch"
@@ -207,7 +207,7 @@
    "macro": "US-Zoll 12,5%, KI-Bewertungssorgen",
    "an": {
     "target": 91,
-    "date": "13.11.2026",
+    "date": "02.12.2026",
     "range": "70.00–115.00",
     "rating": "4 Kauf / 5 Halten / 1 Verkauf (10 Analysten)",
     "src": "cash.ch"
@@ -221,9 +221,9 @@
    "risk": "high",
    "macro": "US-Baukonjunktur, Zinsniveau",
    "an": {
-    "target": 40.01,
-    "date": "13.11.2026",
-    "range": "29.13–48.50",
+    "target": 38.92,
+    "date": "26.11.2026",
+    "range": "29.13–45.00",
     "rating": "5 Kauf / 5 Halten / 1 Verkauf (11 Analysten)",
     "src": "cash.ch"
    }
@@ -237,9 +237,9 @@
    "macro": "Franken-Stärke, EU-Baukonjunktur",
    "an": {
     "target": 595.06,
-    "date": "03.11.2026",
+    "date": "02.12.2026",
     "range": "465.00–712.00",
-    "rating": "9 Kaufen / 5 Halten / 3 Verkaufen (17 Analysten)",
+    "rating": "5 Kauf / 9 Halten / 3 Verkauf (17 Analysten)",
     "src": "cash.ch"
    }
   },
@@ -251,11 +251,11 @@
    "risk": "mid",
    "macro": "US-Zoll, China-Konkurrenz",
    "an": {
-    "target": 84.02,
-    "date": "13.11.2026",
-    "range": "70.00–94.00",
-    "rating": "16 Kauf / 4 Neutral / 0 Verkauf (20 Analysten)",
-    "src": "cash.ch"
+    "target": 82.39,
+    "date": "22.09.2026",
+    "range": "63.00–93.00",
+    "rating": "12 Kauf / 8 Halten / 1 Verkauf (21 Analysten)",
+    "src": "marketscreener.com"
    }
   },
   {
@@ -266,11 +266,11 @@
    "risk": "mid",
    "macro": "Pharma-Zoll bis 15% (Ausnahmen)",
    "an": {
-    "target": 209,
-    "date": "20.11.2026",
-    "range": "175.00–230.00",
-    "rating": "15 Kauf / 2 Halten / 0 Verkauf (17 Analysten)",
-    "src": "cash.ch"
+    "target": 204.3,
+    "date": "02.12.2026",
+    "range": "135.93–266.74",
+    "rating": "14 Kauf / 2 Halten / 1 Verkauf (17 Analysten)",
+    "src": "investing.com"
    }
   },
   {
@@ -296,10 +296,10 @@
    "risk": "low",
    "macro": "FDA-Zulassungen, Patentabläufe, Frankenkurs, Gesundheitspolitik",
    "an": {
-    "target": 402.26,
-    "date": "13.11.2026",
+    "target": 407.3,
+    "date": "01.12.2026",
     "range": "250.00–500.00",
-    "rating": "11 Kauf / 7 Neutral / 1 Verkauf (19 Analysten)",
+    "rating": "11 Kauf / 7 Halten / 1 Verkauf (19 Analysten)",
     "src": "cash.ch"
    }
   }
@@ -319,9 +319,11 @@
   }
  ],
  "kursziele": {
-  "aktualisiert": "2026-11-20",
-  "gueltig": 20,
-  "fehler": []
+  "aktualisiert": "2026-12-02",
+  "gueltig": 19,
+  "fehler": [
+   "Sandoz: keine lesbare Antwort"
+  ]
  },
  "wechsel": [
   {
